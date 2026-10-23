@@ -1108,6 +1108,13 @@
   authors: null
   doi: null
   journal/conference: null
+/0000-0003-1933-5348/work/230982587: !!python/tuple
+- Paolo Falcarin
+- Machine Learning for Skeletal Trauma Detection in Biological Anthropology
+- !!set
+  authors: null
+  doi: null
+  journal/conference: null
 /0009-0003-4022-9766/work/213938451: !!python/tuple
 - Purbasha Chowdhury
 - "Security Management of\_Threats with\_CyberGraph"
