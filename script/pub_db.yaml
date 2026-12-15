@@ -2954,3 +2954,16 @@
   url: https://doi.org/10.1145/3849490
   venue: 'Distributed Ledger Technologies: Research and Practice'
   workid: /0000-0002-0946-5440/work/227717806
+- !Publication
+  contribs:
+  - Luca Olivieri
+  - Luca Pasetto
+  - Luca Negrini
+  - Pietro Ferrara
+  doi: 10.1145/3856305
+  pub_date: 2026-12-15
+  title: 'Smart Contract Termination in Blockchain Systems: Kill Switches, Emergency
+    Stops, Pausing, and Halting Mechanisms'
+  url: https://doi.org/10.1145/3856305
+  venue: 'Distributed Ledger Technologies: Research and Practice'
+  workid: /0000-0002-4678-933X/work/236793325
