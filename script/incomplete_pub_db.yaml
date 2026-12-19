@@ -562,6 +562,13 @@
   in Hyperledger Fabric Smart Contracts'
 - !!set
   journal/conference: null
+/0000-0002-0946-5440/work/237279848: !!python/tuple
+- Agostino Cortesi
+- Interoperability in Enterprise Hyperledger Fabric Blockchains
+- !!set
+  authors: null
+  doi: null
+  journal/conference: null
 /0000-0002-0946-5440/work/26497607: !!python/tuple
 - Agostino Cortesi
 - Preface
